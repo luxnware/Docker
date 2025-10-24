@@ -1,0 +1,8 @@
+Starting my-diary_web_1 ... 
+Host is already in use by another container
+Starting my-diary_web_1 ... error
+
+ERROR: for my-diary_web_1  Cannot start service web: driver failed programming external connectivity on endpoint my-diary_web_1 (13f5e7369fcb6073bdcd2abb92214756a27177046fcd110d534d055ac30cc207): Bind for 0.0.0.0:8080 failed: port is already allocated
+
+ERROR: for web  Cannot start service web: driver failed programming external connectivity on endpoint my-diary_web_1 (13f5e7369fcb6073bdcd2abb92214756a27177046fcd110d534d055ac30cc207): Bind for 0.0.0.0:8080 failed: port is already allocated
+Encountered errors while bringing up the project.
